@@ -55,7 +55,7 @@ export const profile = {
   email: 'saurav14th@gmail.com',
   availability: 'Available for remote roles',
   intro:
-    "I'm Saurav, a software Engineer and a creative developer. I have a passion for creating interactive experiences that are both visually stunning and highly functional. With a strong background in Web applications development and a keen eye for design, I bring ideas to life through code.",
+    "I'm Saurav, a software engineer and creative developer passionate about creating interactive experiences that are both visually stunning and highly functional. With a strong background in web application development and a keen eye for design, I bring ideas to life through code.",
   role: 'Full-stack Software Engineer',
   currently: 'Urja Technologies',
 };
