@@ -54,7 +54,6 @@ function ProjectRow({ project, number, reverse }: ProjectRowProps) {
           className="p-link inline-flex w-fit items-center gap-2.5 font-semibold"
           href="#contact"
         >
-          Know more{" "}
           <span className="arrow" aria-hidden="true">
             &rarr;
           </span>
